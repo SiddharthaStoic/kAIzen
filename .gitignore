@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.DS_Store
+
+# Environments
+venv/
+env/
+.env
+
+# Compressed files
+data/raw/*.gz
